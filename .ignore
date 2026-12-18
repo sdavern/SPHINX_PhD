@@ -1,0 +1,13 @@
+/.git
+/.vscode
+/Backup
+/Content
+/Databases
+/DerivedDataCache
+/Intermediate
+/OldDatabases
+/Saved
+/Plugins/CPPEditorUtilityPlugin/Content
+/Plugins/CPPEditorUtilityPlugin/Intermediate
+/Plugins/ItemUI/Intermediate
+/Plugins/SlateQuickstartWindow/Intermediate
